@@ -41,6 +41,24 @@ Add your source code, hardware circuit diagrams, and project screenshots to this
 - Improved vehicle security
 - Advanced tracking and analytics
 
+
+## Project Output
+
+### Hardware Implementation
+![Hardware Output](hardware-output.png)
+
+### Web Dashboard
+![Dashboard Output](dashboard-output.png)
+
+## Technologies Used
+
+- ESP32
+- GPS
+- IoT
+- HTML, CSS, JavaScript
+- MongoDB
+- Web Dashboard
+
 ## Authors
 - Bhavatharini T
 - Balaji V
